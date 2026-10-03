@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 280" role="img" aria-label="PixConvert">
+  <defs>
+    <mask id="lhlMask" maskUnits="userSpaceOnUse">
+      <path d="M216.463 0H99.0854C80.5636 0 65.5488 15.0148 65.5488 33.5366V150.915C65.5488 169.436 80.5636 184.451 99.0854 184.451H216.463C234.985 184.451 250 169.436 250 150.915V33.5366C250 15.0148 234.985 0 216.463 0Z" fill="white"/>
+    </mask>
+  </defs>
+  <!-- Icon at 240x240, padded 20px from edges -->
+  <g transform="translate(20 20) scale(0.96)">
+    <path d="M150.915 65.5488H33.5366C15.0148 65.5488 0 80.5636 0 99.0854V216.463C0 234.985 15.0148 250 33.5366 250H150.915C169.436 250 184.451 234.985 184.451 216.463V99.0854C184.451 80.5636 169.436 65.5488 150.915 65.5488Z" fill="#0FABF6"/>
+    <path d="M216.463 0H99.0854C80.5636 0 65.5488 15.0148 65.5488 33.5366V150.915C65.5488 169.436 80.5636 184.451 99.0854 184.451H216.463C234.985 184.451 250 169.436 250 150.915V33.5366C250 15.0148 234.985 0 216.463 0Z" fill="#E62C5A"/>
+    <g mask="url(#lhlMask)">
+      <path d="M150.915 65.5488H33.5366C15.0148 65.5488 0 80.5636 0 99.0854V216.463C0 234.985 15.0148 250 33.5366 250H150.915C169.436 250 184.451 234.985 184.451 216.463V99.0854C184.451 80.5636 169.436 65.5488 150.915 65.5488Z" fill="#501B8D"/>
+    </g>
+    <circle cx="157.774" cy="92.2256" r="5.335" fill="#FFFFFF" opacity="0.95"/>
+    <circle cx="92.2256" cy="157.774" r="5.335" fill="#FFFFFF" opacity="0.95"/>
+  </g>
+  <!-- Wordmark: Pix in slate, Convert in magenta -->
+  <text x="296" y="180"
+        font-family="'Inter','SF Pro Display','Segoe UI',sans-serif"
+        font-weight="800" font-size="132" letter-spacing="-4"
+        fill="#0F172A">Pix<tspan fill="#E62C5A">Convert</tspan></text>
+</svg>
